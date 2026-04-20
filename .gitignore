@@ -1,0 +1,8 @@
+__pycache__/
+*.yml
+*.csv
+Buildings/*/TrainingImage/
+Buildings/*/TrainingImageLabel/
+Buildings/*/ImagesUnknown/
+.gemini/
+.agents/
