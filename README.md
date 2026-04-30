@@ -41,7 +41,7 @@ pip install opencv-python opencv-contrib-python numpy pandas pillow
 python main.py
 🧑‍💻 Usage Guide
 1. Register a Student
-Enter ID (numeric) and Name (alphabetical)
+Enter ID (numeric) and Name (alphabetical) along with mentors or a recivers mail ID
 Select building
 Click "Take Images"
 
